@@ -1,0 +1,3 @@
+Local source and rotation checks passed
+Frequency matrix sample passed
+Minimum direct estimate over 19 rows 5.60244760
