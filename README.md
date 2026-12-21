@@ -25,7 +25,7 @@ python3 -IB direct.py
 python3 -IB search.py
 ~~~
 
-[direct.py](direct.py) tests the local identities on synthetic data, the frequency matrix by sampled eigenvalues and the quadratic roots by direct angular integration. [search.py](search.py) reconstructs the numerical search for the trial diagonal weights using the earlier phase coefficient, before refinement of the exact test. Optimizer rounding can vary. The [log](log.md) also records exploratory attempts. The materials retain the final replay and diagnostics, omitting temporary exploratory scripts.
+[direct.py](direct.py) tests the local identities on synthetic data, the frequency matrix by sampled eigenvalues and the quadratic roots by direct angular integration. [search.py](search.py) reconstructs the numerical search for the trial diagonal weights using the earlier phase coefficient, before refinement of the exact test. Optimizer rounding can vary. The [log](log.md) records the same attempts. The [redacted session export](trace/README.md) keeps the original timestamps, searches, tool calls and outputs. [trace/scripts](trace/scripts/) holds the exploratory scripts after the recorded edits.
 
 ## Sources
 

@@ -1,0 +1,4 @@
+def solve(k,X=[1.,1.,1.,1.,2.,2.,2.,2.]):
+ a=minimize(fun,X,args=(k,),method='SLSQP',bounds=[(1e-6,100)]*8, constraints=[dict(type='ineq',fun=cst,args=(k,))], options=dict(ftol=1e-9,maxiter=300))
+ print(k,round(-a.fun,6),a.x.round(5),np.min(cst(a.x,k)),a.success,flush=True)
+ return a.x
